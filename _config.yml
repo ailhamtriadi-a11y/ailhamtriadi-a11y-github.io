@@ -14,19 +14,19 @@ timezone:
 # jekyll-seo-tag settings › https://github.com
 # ↓ --------------------------
 
-title: Chirpy # the main title
+title: Ailham Triadi # the main title
 
-tagline: A text-focused Jekyll theme # it will display as the subtitle
+tagline: Catatan Matematika dan Pembelajaran # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   A minimal, responsive and feature-rich Jekyll theme for technical writing.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://github.io', note that it does not end with a '/'.
-url: "https://github.io"
+url: "https://ailhamtriadi-a11y.github.io"
 
 github:
-  username: github_username # change to your GitHub username
+  username: ailhamtriadi-a11y # change to your GitHub username
 
 twitter:
   username: twitter_username # change to your Twitter username
@@ -34,13 +34,12 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
+  name: Ailham Triadi
   email: example@domain.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com # change to your Twitter homepage
-    - https://github.com # change to your GitHub homepage
+    - https://github.com/ailhamtriadi-a11y # change to your GitHub homepage
     # Uncomment below to add more social links
     # - https://facebook.com
     # - https://linkedin.com
